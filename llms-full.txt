@@ -1,0 +1,460 @@
+===== / =====
+
+No app · no account · ~20 seconds
+Get it
+signed
+in seconds.
+Send a PDF. Your signer taps a link and signs from their phone — no app to install, no account to create. On the web or in Telegram.
+Sign a document → Telegram bot
+Free for 7 days · no card needed
+I
+Inkline
+signing
+tenancy agreements freelance contracts NDAs invoices consent forms quotes service agreements tenancy agreements freelance contracts NDAs invoices consent forms quotes service agreements
+Three steps.
+That's the whole product.
+01 Send a PDF
+Upload any document on the web, or send it to the Telegram bot. Add who needs to sign.
+02 Share the link
+You get a signing link — we email it to your signer, or you share it however you already talk to them.
+03 Signed & returned
+They tap where to sign and draw it with a finger. Everyone gets the signed copy back.
+Not a squiggle.
+Proof.
+Every signature is timestamped and bound to an audit trail — sent, opened, signed, returned — kept on record for you. And the signed file stays clean: your original document, with just the signature added where it belongs.
+Timestamped, attributable signatures
+Full audit trail kept on every document
+Clean signed PDF — nothing added but the signature
+Legally recognised electronic signatures
+Signing record
+Signer James Carter
+Signed 2026-11-17 09:41
+Document tenancy-agreement.pdf
+Fingerprint 9f2ab4…e07c1d
+sent → opened → signed → returned
+Priced like a tool,
+not a subscription trap.
+Free trial
+7 days
+Everything included. No card needed to start.
+Monthly
+$9 / month
+Unlimited documents and signers, after your trial. Pay by card. Cancel anytime.
+Yearly 2 months free
+$90 / year
+Same unlimited plan, billed once a year. Best value. Cancel anytime.
+Start free → or use the Telegram bot
+
+===== /blog =====
+
+The Inkline blog
+Plain-English guides to electronic signatures, signing documents, and getting paperwork done without the paperwork.
+25 November 2026 · 6 min read How to Send a Document for Signature (Free, No Account Needed)
+Most guides tell you how to sign. This one is for the other side — how to send a document and actually get it signed, in under a minute, with no account for the signer.
+Read →
+18 November 2026 · 6 min read How to Sign a PDF on Your Phone (iPhone & Android), Free
+No printer, no scanner. Here's how to sign a PDF on iPhone and Android in under a minute — and the easier way when you need someone else to sign.
+Read →
+17 November 2026 · 6 min read The Best DocuSign Alternatives in Nigeria (2026)
+DocuSign is powerful, but priced in dollars for big teams. Here are the best e-signature options for Nigerian businesses and individuals in 2026 — and how to pick.
+Read →
+17 November 2026 · 6 min read How to Sign a Tenancy Agreement in Nigeria (Online, Step by Step)
+What a Nigerian tenancy agreement must contain, whether you can sign it online (you can), stamping and registration, and the exact steps to get it signed.
+Read →
+17 November 2026 · 4 min read Electronic Signature vs Digital Signature: What's the Difference?
+They sound identical but they're not the same thing. Here's the difference in plain English — and which one you actually need for a contract.
+Read →
+17 November 2026 · 5 min read How to Sign a PDF Online for Free (No App, No Account)
+Skip the print-sign-scan dance. Here's how to sign a PDF — or get someone else to — online and free, from any phone, with no app and no account.
+Read →
+17 November 2026 · 5 min read What Is an Electronic Signature? A Simple Guide
+An electronic signature is any digital way of showing you agreed to a document. Here's what counts, the difference from a 'digital signature', and whether it's binding.
+Read →
+17 November 2026 · 6 min read Is an Electronic Signature Legal in Nigeria? (2026 Guide)
+Electronic signatures are recognised in Nigeria under the Evidence Act 2011 and CAMA 2020 — but a few documents still need wet ink. Here's the plain-English version.
+Read →
+
+===== /privacy =====
+
+Privacy Policy
+Last updated: 17 July 2026
+This policy explains how The 36th Company Ltd ("we", "us") handles personal data when you use Inkline. We are the data controller for the personal data described here. We process personal data in line with the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018.
+What we collect
+When you use Inkline as a sender, we process your WhatsApp number, the name shown on your WhatsApp profile, and the documents and signer details you provide. When you sign a document, we process your name, your WhatsApp number, your electronic signature image, the document you sign, and technical information collected at the point of signing — including the time, your IP address, and your browser's user-agent string. Where you use one-time codes, we process a temporary verification code.
+Why we process it, and our legal basis
+We process this data to provide the signing service you have asked for — delivering documents, capturing signatures, producing the completed document and its certificate, and notifying the parties. Our legal basis is the performance of a contract with you and our legitimate interest in operating the service. We process signing metadata (time, IP, user-agent, verification) to create a reliable record of the transaction, which is a legitimate interest of the parties relying on the signature and, where applicable, necessary to establish the legal effect of the signature.
+The document content
+We store the documents you send so that signers can review them and so a completed copy can be produced and delivered. We do not sell your documents or use their content for advertising. Where our service generates an optional plain-language summary of a document, the document text is sent to our AI provider solely to produce that summary and is not used to train their models under the terms we operate on. You can send documents without relying on the summary feature.
+Who we share it with
+We share personal data with the providers that make Inkline work, acting as our processors: Meta (WhatsApp) to send and receive messages; our hosting and serverless provider; our database and file storage provider; and, where the summary feature is used, our AI provider. We share the completed document and certificate with the other parties to that document, which is the purpose of the service. We may disclose data if required by law or to protect our legal rights.
+International transfers
+Some of our providers are located outside the UK. Where personal data is transferred outside the UK, we rely on appropriate safeguards such as the UK's international data transfer agreement or an adequacy decision.
+How long we keep it
+We keep completed documents and their audit records for as long as needed to provide the service and to preserve the integrity of the signature record, and as required to meet legal or regulatory obligations. Incomplete or cancelled requests, one-time codes, and short-lived session data are removed on a shorter cycle. You can ask us to delete data as described below, subject to our need to retain records of completed transactions.
+Your rights
+Under UK GDPR you have the right to access the personal data we hold about you, to have inaccurate data corrected, to have data erased in certain circumstances, to restrict or object to processing, and to data portability. To exercise these rights, contact us using the details below. You also have the right to complain to the Information Commissioner's Office (ICO), the UK's data protection regulator, at ico.org.uk.
+Security
+We use access controls, encrypted connections, and private storage to protect personal data, and we limit access to what is needed to run the service. No system is completely secure, but we take reasonable steps to protect your information.
+Children
+Inkline is not intended for use by anyone under 18, and we do not knowingly collect data from children.
+Changes
+We may update this policy. Where changes are significant we will take reasonable steps to make you aware. The date at the top shows when it was last revised.
+Contact
+For any privacy question or to exercise your rights, contact The 36th Company Ltd, London, United Kingdom, at the contact address published on our website.
+This document is a general template and not legal advice. For a service that processes personal data and legal documents, you should have your policies reviewed by a qualified adviser.
+
+===== /terms =====
+
+Terms of Service
+Last updated: 17 July 2026
+These terms govern your use of Inkline, an electronic signature service operated by The 36th Company Ltd ("we", "us"), a company registered in England and Wales. By sending a document, signing a document, or otherwise using Inkline, you agree to these terms. If you do not agree, do not use the service.
+What Inkline does
+Inkline lets you send documents for signature over WhatsApp and the web. A sender uploads a document and nominates signers; each signer reviews the document and applies an electronic signature; a completed copy with a certificate of completion is returned to the parties. Inkline records a trail of the key events for each document.
+Electronic signatures and legal effect
+Signatures made through Inkline are simple electronic signatures. In the UK and EU, electronic signatures are generally admissible and can be legally binding under the Electronic Communications Act 2000 and the eIDAS Regulation. However, some documents have specific legal requirements and are not suitable for a simple electronic signature. Inkline must not be used to sign wills, deeds, documents requiring a witness or notary, transfers of land or property, or any document that law or regulation requires to be executed in a particular form. You are responsible for confirming that a simple electronic signature is appropriate for your document. We do not provide legal advice, and nothing in the service is legal advice.
+Your responsibilities
+You are responsible for the documents you send, the accuracy of the signer details you provide, and having the right to send a document to the people you nominate. You must not use Inkline to send unlawful, fraudulent, harassing, or infringing content, to impersonate another person, or to obtain a signature by deception. You must have the authority of each person whose phone number you enter. You are responsible for keeping any links we send to you and your signers appropriately private.
+Signer verification
+Inkline verifies a signer's identity by their possession of the WhatsApp number to which the signing request is sent, and optionally by a one-time code. This is a reasonable but not infallible method of identification. We do not guarantee that a signer is who they claim to be, and we are not responsible for determining the legal capacity or authority of any signer.
+Availability
+We aim to keep Inkline available but do not guarantee uninterrupted or error-free service. Inkline depends on third parties including WhatsApp (Meta), our hosting and database providers, and others; interruptions to those services may affect Inkline. We may change, suspend, or discontinue features at any time.
+Fees
+Inkline includes a number of free documents for each sender. After the free allowance is used, continued sending requires a paid subscription, which unlocks unlimited documents for the subscription period. Prices are shown to you before you subscribe. Subscriptions renew automatically until cancelled; you can cancel at any time and will retain access until the end of the paid period. We may change pricing on reasonable notice. Payments are handled by our payment providers (Stripe and, in some regions, Flutterwave); fees already paid are non-refundable except where required by law.
+Liability
+Inkline is provided "as is". To the fullest extent permitted by law, we exclude all implied warranties and are not liable for indirect or consequential loss, loss of profits, or loss of data. Nothing in these terms excludes liability that cannot be excluded by law, including for death or personal injury caused by negligence or for fraud. Subject to that, our total liability arising from your use of Inkline is limited to the greater of the fees you paid us in the twelve months before the claim, or £100.
+Termination
+You may stop using Inkline at any time. We may suspend or end your access if you breach these terms or use the service unlawfully. Completed documents and their audit records may be retained as described in our Privacy Policy.
+Governing law
+These terms are governed by the laws of England and Wales, and the courts of England and Wales have exclusive jurisdiction.
+Contact
+Questions about these terms can be sent to us at the contact address published on our website. The 36th Company Ltd, London, United Kingdom.
+This document is a general template and not legal advice. You should obtain your own legal advice on your specific circumstances before relying on Inkline for important agreements.
+
+===== /app =====
+
+New Sent Drafts
+Send on the web
+Get a PDF signed
+Upload it, add who needs to sign, then send now or save it for later.
+Your name
+Your email We send your signed copy here, and your drafts are saved under it.
+📄 Choose a PDF to sign PDF, up to 20MB
+Who needs to sign?
++ Add another signer or add many at once ⬆ Upload a list (CSV or Excel) Paste a list
+Upload a CSV or Excel file with a name and email column — any order works. Up to 50 signers. No email? Leave it blank and you'll get a link to share yourself.
+Message (optional)
+Also email the signed copy to (optional) Extra people who should get the finished document but don't need to sign. Separate with commas.
+Send for signing Save as draft Free for 7 days · no card needed
+
+===== /blog/how-to-send-a-document-for-signature =====
+
+← All articles
+How to Send a Document for Signature (Free, No Account Needed)
+25 November 2026 · 6 min read · Emeka Azubuike
+There are two sides to e-signing. Plenty of guides explain how to sign a document someone sent you. This one is about the harder half: you have a contract, an offer letter, or an agreement, and you need someone else to sign it — ideally without emailing a PDF back and forth, printing anything, or making them create an account.
+Here's the whole process, start to finish, and the few things that make a signed document actually hold up.
+The 5 steps to send a document for signature
+Whatever tool you use, sending for signature follows the same shape. With Inkline it looks like this:
+Upload the document. Attach the PDF you want signed. If it's a Word file, export it to PDF first — that locks the layout so it looks the same for everyone.
+Add who needs to sign. Enter each signer's name and email. You can add more than one person — a tenant and a landlord, two business partners, a whole board — and everyone signs the same document.
+Mark where they sign. Tap the spot on the page where each person's signature goes. This is the step most people skip and later regret: when the signer opens the document, their signature box is already sitting in the right place, so there's no guessing and nothing lands in the wrong spot.
+Send it. Each signer gets a link — by email, or one you can share on WhatsApp, Telegram, or anywhere. No attachment to download, no software to install.
+Get the signed copy back. The moment everyone has signed, you and your signers all receive the completed document, with a record of who signed and when.
+Why "where they sign" matters
+The single biggest cause of a messy signing is leaving the signer to work out where to put their signature. They scroll a three-page contract, aren't sure which line is theirs, and either sign the wrong place or give up and message you asking.
+Marking the signature spot before you send removes all of that. The signer opens the link, sees a clearly highlighted box that says "sign here," taps it, draws their signature with a finger, and they're done. On a phone the whole thing takes about 20 seconds. If you'd rather not place the box yourself, you can still just send it and let the signer choose the spot — but for anything with a specific signature line, placing it is worth the extra few seconds.
+Sending to more than one person
+Most real documents need more than one signature. A tenancy agreement needs the tenant and the landlord. A partnership deal needs every partner. When you send for signature, add each person as a separate signer, and give each one their own signature spot on the page so it's obvious who signs where.
+A good signing tool then tracks the whole thing for you: who has signed, who hasn't, and a one-tap way to nudge the person holding things up. You're not left wondering whether your email got buried — you can see it.
+What makes the signed document hold up
+A signature on its own is just a picture. What gives a signed document weight if it's ever questioned is the record around it :
+Who signed — tied to an email, a device, a link that was sent to that specific person.
+When — a timestamp for each signature.
+That nothing changed after — the finished file is the one everyone agreed to, not an edited version.
+Any serious signing tool keeps this automatically, which is why sending for signature through a proper tool is safer than emailing a PDF and asking someone to "sign and send it back." We go deeper on the legal side here: Is an electronic signature legal in Nigeria?
+Send it clean — no clutter on the file
+One thing people quietly hate about some signing tools: they staple a noisy certificate page onto the front of your document. When you send a contract for signature, the copy that comes back should be your document — the same pages you sent, with the signatures added where they belong, and nothing else bolted on. The signing record is kept separately, not stamped across your agreement.
+What you'll need before you send
+The document as a PDF .
+Each signer's name and email (or a way to send them a link).
+Thirty seconds to drop a signature box on each signing spot.
+That's it. No scanner, no printer, no app for the person signing.
+Send your first document
+If you need something signed today, send it with Inkline : upload the PDF, add your signers, tap where each person signs, and send. Your signer opens a link, signs from their phone with no account, and everyone gets the finished copy back. It's free for 7 days, and the signer never pays or signs up.
+This article is general information, not legal advice. For high-value or specialised documents, check the specific requirement or speak to a qualified lawyer.
+Frequently asked questions
+How do I send a document for someone to sign?
+Upload the PDF, add the signer's name and email, mark where they should sign, and send. They get a link, open it, sign from their phone or computer, and you both receive the signed copy. With Inkline the signer needs no account.
+Can I send one document to multiple signers?
+Yes. Add each person as a separate signer and give each one their own signature spot on the page. Everyone signs the same document, and you can see who has signed and remind anyone who hasn't.
+Does the person signing need an account or an app?
+No. With Inkline the signer just opens the link you send, taps where their signature goes, and draws it with a finger. No download, no sign-up, no payment on their side.
+Is a document signed this way legally valid?
+For most business documents, yes. Electronic signatures are legally recognised in Nigeria and most countries. What matters is a record of who signed and when, which a proper signing tool keeps for you automatically.
+Get a document signed in about 20 seconds
+No app, no account. Send a PDF, the other person signs from their phone, everyone gets the copy. Free for 7 days.
+Send a PDF for signing → Keep reading
+How to Sign a PDF on Your Phone (iPhone & Android), Free
+The Best DocuSign Alternatives in Nigeria (2026)
+Is an Electronic Signature Legal in Nigeria? (2026 Guide)
+
+===== /blog/how-to-sign-a-pdf-on-your-phone =====
+
+← All articles
+How to Sign a PDF on Your Phone (iPhone & Android), Free
+18 November 2026 · 6 min read · Emeka Azubuike
+You don't need a printer, a scanner, or a laptop to sign a PDF. Your phone can do it in under a minute — and if you need someone else to sign, there's an even simpler way that works on any phone with no app at all. Here's all of it.
+Sign a PDF on iPhone or iPad
+iPhones have signing built in through the Markup tool — no app to download.
+Open the PDF (from Files, Mail, or Messages) and tap it to preview.
+Tap the Markup icon — the pen tip in a circle.
+Tap the + button, then Signature .
+Draw your signature with your finger (or pick one you saved before), then tap Done.
+Drag the signature to the right spot, resize it with the handles, and tap Done to save.
+If the document came as an email attachment, you can mark it up and sign right inside Mail, then send it back. Your signature is saved for next time, so it's a few taps after the first go.
+Sign a PDF on Android
+Android doesn't have one universal signing tool built in, so the reliable free route is the Adobe Acrobat Reader app (free from the Play Store):
+Open the PDF in Acrobat Reader.
+Tap the Fill & Sign tool (the fountain-pen icon).
+Tap Create Signature , draw it with your finger, and save.
+Tap where it should go on the page, then resize and position it.
+Save or share the signed PDF.
+Some phones have their own option too — Samsung devices can annotate and sign PDFs with the S Pen, and Google Drive handles light annotation — but Adobe's Fill & Sign is the most dependable free method across Android phones.
+The catch with phone signing
+All of the above do the same thing: they let you sign your own copy of a document. That's perfect when you just need to add your signature and send it back. But two common situations they don't solve:
+Getting someone else to sign. You can't make a client, tenant, or colleague mark up a PDF on their phone — and talking them through Markup or installing Adobe is a hassle.
+Proving who signed, and when. A signature image on a PDF has no record behind it. If it's ever questioned, you have nothing showing who signed or that the file wasn't changed afterward.
+The easier way: send a link, they sign on their phone
+When you need another person to sign — or you just want it done without installing anything — a signing tool is quicker than any of the above. With Inkline :
+Upload the PDF and add who needs to sign.
+They get a link (by email, or one you share on WhatsApp or anywhere).
+They open it, tap exactly where their signature goes, draw it with a finger, and that's it — no app, no account .
+Everyone gets the signed copy back, with a record of who signed and when.
+On a phone the whole thing takes about 20 seconds for the signer, and you can see who's signed and nudge anyone who hasn't. It's the difference between signing a document yourself and actually getting a document signed .
+Is signing on your phone legally valid?
+Yes, for most documents. Electronic signatures are legally recognised in Nigeria and most countries — what matters is a record of who signed and when, which is exactly what a proper signing tool keeps. We cover the Nigerian rules here: Is an electronic signature legal in Nigeria?
+Need to get something signed right now? Send it with Inkline → — free for 7 days, no account for your signer.
+Get a document signed in about 20 seconds
+No app, no account. Send a PDF, the other person signs from their phone, everyone gets the copy. Free for 7 days.
+Send a PDF for signing → Keep reading
+How to Sign a PDF Online for Free (No App, No Account)
+What Is an Electronic Signature? A Simple Guide
+Is an Electronic Signature Legal in Nigeria? (2026 Guide)
+
+===== /blog/best-docusign-alternatives-nigeria =====
+
+← All articles
+The Best DocuSign Alternatives in Nigeria (2026)
+17 November 2026 · 6 min read · Emeka Azubuike
+DocuSign more or less invented mainstream e-signing, and it's a solid product. But for a lot of Nigerian businesses and individuals it's overkill: it's priced per user in US dollars, built for large teams and complex workflows, and it asks your signers to go through an account-style flow. If you just need to get a contract signed quickly and cheaply, there are better fits.
+Here's an honest look at the main options, who each suits, and how to choose.
+The main options
+DocuSign
+The enterprise standard. Deep features, integrations, and workflow controls. Best if you're a larger organisation that needs advanced routing, compliance tooling, and lots of integrations, and you're comfortable paying in USD per user. For a small business or a one-off agreement, it's more than you need.
+Flowmono
+A Nigerian platform that combines e-signatures with no-code workflow automation. A good fit if your main problem is automating multi-step internal processes (approvals, document routing) rather than simply getting something signed. If you want workflow automation as well as signatures, it's worth a look.
+Zoho Sign / Signeasy
+Established global tools with free or low-cost tiers and mobile apps. Reasonable middle-ground choices if you already live in a particular software ecosystem (for example, Zoho) or want a traditional app-based signing experience.
+Inkline
+Built for exactly the "just get it signed" case, with a Nigerian audience in mind:
+Pays in naira , not dollars per user.
+No app and no account for the signer — they open a link, tap where to sign, draw their signature, done in about 20 seconds.
+Works on Telegram and the web , so you can send a document in the channel people already use.
+Clean signed file — the finished PDF is your original with just the signature added where it belongs, plus a record of who signed and when.
+Free for 7 days , no card needed.
+It's the lightest, fastest option if your goal is signatures rather than a whole document-automation suite.
+How to choose
+Large team, complex approvals, USD budget → DocuSign.
+Want workflow automation alongside signing → Flowmono.
+Already in a specific software ecosystem → Zoho Sign or your suite's built-in tool.
+Just need documents signed, fast, in naira, without making signers install anything → Inkline .
+The one thing that matters either way
+Whatever you pick, make sure it keeps a record of who signed and when, and leaves the document intact. That's what makes an electronic signature hold up — see Is an electronic signature legal in Nigeria? for why the audit trail matters more than the signature image itself.
+Want to try the fast route? Send your first document with Inkline → — free for 7 days, no account for your signers.
+Get a document signed in about 20 seconds
+No app, no account. Send a PDF, the other person signs from their phone, everyone gets the copy. Free for 7 days.
+Send a PDF for signing → Keep reading
+Is an Electronic Signature Legal in Nigeria? (2026 Guide)
+How to Sign a PDF Online for Free (No App, No Account)
+
+===== /blog/how-to-sign-a-tenancy-agreement-in-nigeria =====
+
+← All articles
+How to Sign a Tenancy Agreement in Nigeria (Online, Step by Step)
+17 November 2026 · 6 min read · Emeka Azubuike
+A tenancy agreement is one of the most common documents Nigerians sign — and one of the most common to get signed badly, with missing details or no proper record. Here's how to do it right, including whether you can skip the printing and sign online (you can).
+What a tenancy agreement should contain
+Before signing anything, check the agreement clearly states:
+The parties — full names and addresses of the landlord and tenant.
+The property — a clear description of what's being let.
+The term — start date and length (e.g. one year), and renewal terms.
+The rent — amount, how often, and how it's paid.
+Other sums — caution/security deposit, service charge, agency/legal fees.
+Obligations — repairs, use of the property, subletting, notice periods.
+Signatures and witnesses — both parties sign; a witness for each side is good practice.
+Can you sign a tenancy agreement electronically in Nigeria?
+Yes. A tenancy agreement is an ordinary contract, and electronic signatures are recognised in Nigeria under the Evidence Act 2011 and related laws. A tenancy agreement signed electronically — with a record of who signed and when — is valid and enforceable. (We cover the legal basis in full in Is an electronic signature legal in Nigeria? )
+Two practical points that are easy to miss:
+Stamping (stamp duty). Tenancy agreements attract stamp duty. Signing electronically doesn't remove this — stamp the agreement with the relevant authority so it's properly admissible and recognised.
+Registration for longer leases. A short tenancy usually doesn't need registration, but longer leases (commonly those over three years) may need to be registered at the state land registry. Check your state's rules.
+Step by step: get it signed online
+Finalise the wording — make sure everything in the checklist above is filled in and both sides have read it.
+Save it as a PDF.
+Send it for signing. Go to inklinesign.com/app , upload the PDF, and add the other party (landlord or tenant) by name, and email if you have it. Add a witness as an extra signer if you want one on the document.
+They sign from their phone. The signer opens the link, taps the signature line on the page, and draws their signature. No app, no account.
+Everyone gets the signed copy back automatically, with the signing details recorded.
+Stamp it. Take the signed agreement for stamping (stamp duty), and register it if the lease length requires it.
+Why keep a proper record
+Tenancy disputes happen — over rent, deposits, repairs, or notice. The agreement is only as useful as your proof that it was agreed. A signed PDF with a record of who signed and when is far stronger than a loose scan. That record is exactly what a signing tool keeps for you.
+This is general information, not legal advice. Tenancy rules and stamp-duty rates vary by state — confirm the specifics for your state, or ask a lawyer for a high-value lease.
+Get a document signed in about 20 seconds
+No app, no account. Send a PDF, the other person signs from their phone, everyone gets the copy. Free for 7 days.
+Send a PDF for signing → Keep reading
+Is an Electronic Signature Legal in Nigeria? (2026 Guide)
+How to Sign a PDF Online for Free (No App, No Account)
+
+===== /blog/electronic-signature-vs-digital-signature =====
+
+← All articles
+Electronic Signature vs Digital Signature: What's the Difference?
+17 November 2026 · 4 min read · Emeka Azubuike
+"Electronic signature" and "digital signature" get used as if they mean the same thing. They're related, but they're not identical — and the difference matters when you're deciding how to sign something important.
+The short version
+An electronic signature is the broad concept: any electronic way of showing you agreed to a document — a drawn signature, a typed name, a click.
+A digital signature is a specific technology used to secure a signature, using cryptography (public-key / PKI) to bind the signature to the document and make tampering detectable.
+So a digital signature is one kind of electronic signature — the most technically secure kind — but most electronic signatures you'll ever make aren't "digital signatures" in that strict sense. And that's fine.
+A side-by-side look
+What it is — E-signature: a legal/consent concept. Digital signature: a cryptographic method.
+How it proves identity — E-signature: email, phone, device, timestamp, audit trail. Digital signature: a certificate issued by a certificate authority.
+Tamper evidence — E-signature: via the audit trail and a sealed copy. Digital signature: built into the cryptography.
+Typical use — E-signature: everyday contracts, NDAs, tenancy agreements, forms. Digital signature: high-security or regulated settings — some government filings, certain financial documents.
+Which one do you actually need?
+For almost all business — a freelance contract, a tenancy agreement, an NDA, a service agreement, an offer letter — a well-made electronic signature with a proper audit trail is enough, and it's legally recognised. You only need a formal digital-signature (PKI) setup when a specific law, regulator, or counterparty demands that exact standard.
+The thing that actually protects you in a dispute isn't whether the signature was "digital" — it's whether you can show who signed, when, and that the document wasn't changed afterward . A good e-signature tool records all three.
+What about the law?
+Electronic signatures are legally recognised in Nigeria and most countries. For the Nigeria-specific detail, see Is an electronic signature legal in Nigeria? If you're still fuzzy on the basics, start with What is an electronic signature?
+When you're ready to sign something, Inkline gives you a legally recognised electronic signature with the full record kept for you — no app, no account.
+Get a document signed in about 20 seconds
+No app, no account. Send a PDF, the other person signs from their phone, everyone gets the copy. Free for 7 days.
+Send a PDF for signing → Keep reading
+What Is an Electronic Signature? A Simple Guide
+Is an Electronic Signature Legal in Nigeria? (2026 Guide)
+
+===== /blog/how-to-sign-a-pdf-online-free =====
+
+← All articles
+How to Sign a PDF Online for Free (No App, No Account)
+17 November 2026 · 5 min read · Emeka Azubuike
+Printing a document, signing it, scanning it, and emailing it back is one of the most annoying small tasks in work. The good news: you don't have to. You can sign a PDF — or send one for someone else to sign — entirely online, for free, from a phone or laptop, without installing anything.
+Here's how.
+What you'll need
+The PDF you want signed.
+The name (and optionally email or phone) of whoever needs to sign.
+A browser. That's it — no app, no account.
+Option 1: Send a PDF for someone else to sign
+This is the common case — you have a contract and you need a client, tenant, or colleague to sign it.
+Go to inklinesign.com/app .
+Enter your name and email, and upload the PDF.
+Add the signer's name (and their email, if you have it).
+Send. The signer gets a link — by email, or one you can share on WhatsApp or anywhere else.
+They open the link, tap exactly where their signature should go on the page, draw it with a finger, and that's it.
+Everyone gets the signed copy back automatically.
+No account is created for the signer, and they don't install anything. On a phone it takes about 20 seconds.
+Option 2: Sign a document on Telegram
+If you live in Telegram, Inkline also works as a bot. Send the PDF to @InklineSignbot , add who should sign, and the signing link goes straight to their chat. Same result, inside the app you already use.
+Make the signature land in the right place
+A common frustration with free tools is the signature covering text or landing in the wrong spot. When you sign with Inkline, you tap the exact point on the page where the signature belongs and can drag to move it or resize it before confirming — so it sits neatly on the signature line and nothing else on the document is touched. The finished file is your original PDF with just the signature added.
+Is signing a PDF online legally valid?
+For most documents, yes. Electronic signatures are legally recognised in Nigeria and most countries. The key is using a tool that records who signed and when. We cover the Nigerian rules in detail here: Is an electronic signature legal in Nigeria?
+Free to start
+Inkline is free for 7 days with no card required, so you can send your first documents straight away. Send a PDF for signing →
+Get a document signed in about 20 seconds
+No app, no account. Send a PDF, the other person signs from their phone, everyone gets the copy. Free for 7 days.
+Send a PDF for signing → Keep reading
+Is an Electronic Signature Legal in Nigeria? (2026 Guide)
+What Is an Electronic Signature? A Simple Guide
+
+===== /blog/what-is-an-electronic-signature =====
+
+← All articles
+What Is an Electronic Signature? A Simple Guide
+17 November 2026 · 5 min read · Emeka Azubuike
+An electronic signature (or e-signature) is any electronic way of showing that a person agreed to the contents of a document. It can be a signature you draw with your finger, your typed name, a tick box you click, or an image of your signature added to a PDF. If it captures your intent to sign, it's an electronic signature.
+That's the whole idea — but a few things trip people up, so let's clear them up.
+Electronic signature vs digital signature
+These sound the same and are often used interchangeably, but they're not quite the same thing:
+An electronic signature is the broad, legal concept: any electronic mark that shows agreement.
+A digital signature is one specific technology used to secure signatures, based on cryptographic certificates (PKI). It's a way of implementing an electronic signature with strong tamper-evidence.
+So every digital signature is an electronic signature, but not every electronic signature is a "digital signature" in the technical sense. For everyday agreements, what you need is a legally valid electronic signature with a clear record — not necessarily the heavyweight cryptographic kind.
+The common types of electronic signature
+Drawn — you sign with your finger or a stylus on a screen.
+Typed — you type your name and it's rendered in a signature font.
+Uploaded — you add an image of your handwritten signature.
+Click-to-sign — you click a button to confirm agreement, with your identity and time recorded.
+What makes an electronic signature valid
+A good e-signature captures three things:
+Intent — you deliberately signed.
+Attribution — it can be tied back to you (via email, phone, device, timestamp).
+Integrity — there's a record that the document wasn't changed after signing.
+The signature image is the visible part; the record behind it is what gives it weight if it's ever questioned.
+Are electronic signatures legally binding?
+In most of the world — yes, including Nigeria, the UK, the EU, and the US. For the Nigeria-specific rules (which laws apply, and the few documents that still need wet ink), see our guide: Is an electronic signature legal in Nigeria?
+When would you use one?
+Any time you'd otherwise print, sign, scan, and email a document back: contracts, NDAs, tenancy agreements, offer letters, consent forms, invoices that need sign-off. An e-signature turns a 20-minute chore into about 20 seconds.
+How to create an electronic signature
+You don't need special software. The simplest route is a signing tool that lets the other person sign from their phone without installing anything. See how to sign a PDF online for free , or just send a document with Inkline and let the signer draw their signature in the browser.
+Get a document signed in about 20 seconds
+No app, no account. Send a PDF, the other person signs from their phone, everyone gets the copy. Free for 7 days.
+Send a PDF for signing → Keep reading
+Is an Electronic Signature Legal in Nigeria? (2026 Guide)
+How to Sign a PDF Online for Free (No App, No Account)
+
+===== /blog/is-electronic-signature-legal-in-nigeria =====
+
+← All articles
+Is an Electronic Signature Legal in Nigeria? (2026 Guide)
+17 November 2026 · 6 min read · Emeka Azubuike
+Short answer: yes. Electronic signatures are legally recognised in Nigeria, and have been for over a decade. The main law is the Evidence Act 2011 , backed up by the Companies and Allied Matters Act (CAMA) 2020 and the Cybercrimes Act 2015 . For the vast majority of everyday business documents — contracts, agreements, invoices, NDAs, offer letters, tenancy agreements — an electronic signature is valid and enforceable.
+But "legal" has nuance. Below is what the law actually says, the handful of documents you still can't sign electronically, and what makes an e-signature likely to hold up if it's ever challenged.
+The laws that make e-signatures valid in Nigeria
+Nigeria doesn't yet have a single, dedicated electronic-transactions statute. Instead, validity rests on a few laws working together:
+Evidence Act 2011, section 93(2) — where a signature is required, that requirement can be satisfied by an electronic signature. This is the core provision: it puts electronic signatures on the same footing as handwritten ones for most purposes.
+Evidence Act 2011, section 84 — governs the admissibility of electronically generated evidence in court. In practice this means a signed electronic document can be used as evidence, often supported by a certificate describing how the record was produced.
+CAMA 2020 — expressly allows electronic signatures and electronic filing for company documents, including filings with the Corporate Affairs Commission (CAC).
+Cybercrimes (Prohibition, Prevention, etc.) Act 2015 — recognises electronic signatures in the context of electronic transactions and gives them evidential weight.
+Taken together, these mean that in Nigeria an electronic signature is not a second-class signature. A contract signed electronically is as binding as one signed with a pen, provided the ordinary rules of contract are met (offer, acceptance, consideration, intention to be bound).
+What makes an electronic signature valid
+Whatever tool you use, a defensible e-signature generally shows three things:
+Intent — the signer meant to sign (they clicked, drew, or typed their signature deliberately).
+Attribution — the signature can be linked to the person who made it (an email, a phone number, a device, a timestamp).
+Integrity — there's a record showing the document wasn't altered after signing, and a trail of who signed what and when.
+This is why the audit trail matters more than the picture of the signature itself. If a signature is ever disputed, the record of how and when it was made is what carries the weight.
+What you (usually) can't sign electronically
+A small set of documents are typically excluded or still expected in wet ink. Treat these as needing a lawyer's eye rather than an app:
+Wills and codicils (testamentary documents).
+Affidavits and other sworn declarations that must be made before a commissioner for oaths.
+Documents that must be notarised or stamped , and some court processes.
+Negotiable instruments such as bills of exchange and promissory notes.
+Certain property and land instruments (for example a registrable deed or a power of attorney over land), which may require physical execution and registration.
+If a document falls into one of these buckets, don't assume an e-signature is enough — check the specific requirement first.
+Will it hold up in court?
+Yes, when it's done properly. Under the Evidence Act, an electronically signed document is admissible, and courts have accepted electronic evidence. The practical tip is simple: keep the audit trail . A signed PDF on its own is weaker than a signed PDF plus a record of the signer's identity, the time, and the fact that the file wasn't changed afterward. Any serious e-signature tool keeps this for you.
+The practical takeaway
+For normal business — a tenancy agreement, a freelance contract, an NDA, a service agreement — you can sign electronically in Nigeria today, and it's legally sound. Use a tool that records who signed, when, and keeps the document intact. Inkline does exactly that: you send a PDF, the other person signs from their phone, and everyone gets the signed copy with the signing details recorded — no app or account needed.
+This article is general information, not legal advice. For a specific document — especially anything high-value or in the excluded categories above — speak to a qualified Nigerian lawyer.
+Frequently asked questions
+Are electronic signatures legal in Nigeria?
+Yes. Electronic signatures are recognised under the Evidence Act 2011 (section 93(2)), CAMA 2020, and the Cybercrimes Act 2015. For most business documents they are as binding as a handwritten signature.
+Which law covers electronic signatures in Nigeria?
+Primarily the Evidence Act 2011, which allows an electronic signature to satisfy a signature requirement and makes electronic documents admissible in court. CAMA 2020 adds recognition for company filings.
+Can I sign a contract electronically in Nigeria?
+Yes. Ordinary contracts — NDAs, tenancy agreements, service and freelance agreements — can be signed electronically and are enforceable, provided the normal rules of contract are met.
+What documents can't be signed electronically in Nigeria?
+Wills and codicils, sworn affidavits, negotiable instruments, and certain property or land instruments typically still require wet-ink signatures or special execution. Check the specific requirement before signing these electronically.
+Will an electronic signature hold up in court in Nigeria?
+Yes, when supported by a proper record. Keep the audit trail — who signed, when, and proof the document wasn't altered — and the signed document is admissible under the Evidence Act 2011.
+Get a document signed in about 20 seconds
+No app, no account. Send a PDF, the other person signs from their phone, everyone gets the copy. Free for 7 days.
+Send a PDF for signing → Keep reading
+What Is an Electronic Signature? A Simple Guide
+How to Sign a PDF Online for Free (No App, No Account)
