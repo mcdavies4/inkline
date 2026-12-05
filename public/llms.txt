@@ -1,0 +1,10 @@
+# InklineSign
+
+> InklineSign is an e-signature product. Send a document, collect signatures, and keep a record of who signed and when.
+
+## Pages
+
+- [Home](https://inklinesign.com/): what InklineSign does
+- [Blog](https://inklinesign.com/blog): guides on e-signatures
+- [Privacy](https://inklinesign.com/privacy)
+- [Terms](https://inklinesign.com/terms)
