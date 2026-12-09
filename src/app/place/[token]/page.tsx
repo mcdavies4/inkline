@@ -43,6 +43,7 @@ export default function PlacePage() {
   const [sentCount, setSentCount] = useState(0);
   const [rendering, setRendering] = useState(true);
   const dragRef = useRef<{ id: string; dx: number; dy: number } | null>(null);
+  const resizeRef = useRef<{ id: string } | null>(null);
 
   // Load metadata
   useEffect(() => {
@@ -152,11 +153,29 @@ export default function PlacePage() {
     dragRef.current = { id, dx: 0, dy: 0 };
     (e.target as HTMLElement).setPointerCapture(e.pointerId);
   };
+  // Drag a box's bottom-right corner to resize it (so boxes can be made small
+  // enough not to cover each other when there are many signers).
+  const startResize = (id: string, e: React.PointerEvent) => {
+    e.stopPropagation();
+    resizeRef.current = { id };
+    (e.target as HTMLElement).setPointerCapture(e.pointerId);
+  };
+
   const onDragMove = (pageIdx: number, e: React.PointerEvent<HTMLDivElement>) => {
-    if (!dragRef.current) return;
+    if (!dragRef.current && !resizeRef.current) return;
     const rect = e.currentTarget.getBoundingClientRect();
     const x = (e.clientX - rect.left) / rect.width;
     const y = (e.clientY - rect.top) / rect.height;
+    if (resizeRef.current) {
+      setFields((prev) =>
+        prev.map((f) =>
+          f.id === resizeRef.current!.id
+            ? { ...f, w: sizeClamp(x - f.x, f.x, 0.05), h: sizeClamp(y - f.y, f.y, 0.025) }
+            : f
+        )
+      );
+      return;
+    }
     setFields((prev) =>
       prev.map((f) =>
         f.id === dragRef.current!.id
@@ -167,6 +186,7 @@ export default function PlacePage() {
   };
   const endDrag = () => {
     dragRef.current = null;
+    resizeRef.current = null;
   };
 
   const save = async () => {
@@ -253,7 +273,7 @@ export default function PlacePage() {
       <div className="place-hint">
         {fields.length === 0
           ? `👆 Tap the document where the ${FIELD_LABEL[activeType].toLowerCase()} should go${meta.multiSigner ? ` for ${signerName(activeSigner)}` : ""}.`
-          : "Drag a box to move it · tap ✕ to remove · add more, then tap “Done — send”."}
+          : "Drag a box to move it · drag its corner to resize · tap ✕ to remove · then “Done — send”."}
       </div>
 
       {/* Field type picker */}
@@ -335,6 +355,12 @@ export default function PlacePage() {
                     </button>
                   )}
                   <button className="place-field-x" onClick={(e) => { e.stopPropagation(); removeField(f.id); }}>✕</button>
+                  <span
+                    className="place-field-resize"
+                    style={{ background: signerColor(f.signerId) }}
+                    onPointerDown={(e) => startResize(f.id, e)}
+                    onClick={(e) => e.stopPropagation()}
+                  />
                 </div>
               ))}
           </div>
@@ -355,4 +381,9 @@ export default function PlacePage() {
 
 function clamp(v: number, size: number): number {
   return Math.max(0, Math.min(1 - size, v));
+}
+
+// Clamp a new width/height: at least `min`, and never past the page edge from its origin.
+function sizeClamp(size: number, origin: number, min: number): number {
+  return Math.max(min, Math.min(1 - origin, size));
 }

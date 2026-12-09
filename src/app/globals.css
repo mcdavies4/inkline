@@ -606,6 +606,11 @@ button {
   border-radius: 50%; background: var(--ink); color: #fff; border: none;
   font-size: 10px; line-height: 18px; padding: 0; cursor: pointer;
 }
+.place-field-resize {
+  position: absolute; right: -8px; bottom: -8px; width: 18px; height: 18px;
+  border-radius: 4px; background: currentColor; border: 2px solid var(--card);
+  cursor: nwse-resize; touch-action: none;
+}
 
 .place-footer {
   position: fixed; bottom: 0; left: 0; right: 0; z-index: 6;
