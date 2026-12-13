@@ -26,6 +26,146 @@ const AUTHOR = "Emeka Azubuike";
 export const POSTS: Post[] = [
   // ------------------------------------------------------------------ newest
   {
+    slug: "how-to-sign-a-contract-online",
+    title: "How to Sign a Contract Online (Step by Step)",
+    description:
+      "How to sign a contract online in minutes — whether you've been sent one to sign or you need someone else to sign yours. No printing, no scanning, no account.",
+    keyword: "how to sign a contract online",
+    date: "2026-12-13",
+    readingMins: 5,
+    excerpt:
+      "No printer, no scanner, no app. Here's how to sign a contract online from any device — both when you've received one, and when you need someone else to sign yours.",
+    bodyHtml: `
+<p>Signing a contract online takes a couple of minutes and works from any phone or laptop — no printing, no scanning, no posting anything back. There are two situations, so jump to the one you're in.</p>
+
+<h2>If someone sent you a contract to sign</h2>
+<p>You've received a link or a PDF and you need to sign it:</p>
+<ol>
+<li><strong>Open the link.</strong> If the sender used a signing tool, you'll get a link that opens the contract in your browser — no account or app to install.</li>
+<li><strong>Read it.</strong> Scroll through the whole thing. A good tool shows you every page.</li>
+<li><strong>Add your signature.</strong> Tap the signature box, then draw your signature with your finger (on a phone) or trackpad, or type it. The sender may have already marked exactly where to sign.</li>
+<li><strong>Confirm.</strong> Tap to finish. You and the sender both get the completed copy, with a record of when you signed.</li>
+</ol>
+<p>If you were just emailed a plain PDF with no signing link, you can sign it yourself in a free online tool — see <a href="/blog/how-to-sign-a-pdf-online-free">how to sign a PDF online for free</a> or <a href="/blog/how-to-sign-a-pdf-on-your-phone">on your phone</a> — then send it back.</p>
+
+<h2>If you need someone else to sign your contract</h2>
+<p>This is the more common case for businesses, landlords and freelancers. You have the contract and you need the other party to sign it:</p>
+<ol>
+<li><strong>Have the contract as a PDF.</strong> If it's in Word, export it to PDF first so the layout is locked.</li>
+<li><strong>Upload it to a signing tool</strong> such as <a href="/app">Inkline</a>.</li>
+<li><strong>Add the signer</strong> — their name and email. Add more than one if several people need to sign.</li>
+<li><strong>Mark where they sign.</strong> Tap the spot on the page so they can't miss it.</li>
+<li><strong>Send.</strong> They get a link, sign from their phone with no account, and the signed copy comes back to everyone automatically.</li>
+</ol>
+<p>Full walkthrough here: <a href="/blog/how-to-send-a-document-for-signature">how to send a document for signature</a>.</p>
+
+<h2>Is a contract signed online valid?</h2>
+<p>Yes — for the vast majority of agreements, an online signature is as legally binding as a handwritten one in the US, UK, EU and most countries. What matters is that there's a record of who signed and when, which a proper signing tool keeps for you. We cover the law in detail here: <a href="/blog/are-electronic-signatures-legally-binding">are electronic signatures legally binding?</a></p>
+
+<h2>Why not just print, sign and scan?</h2>
+<p>You can, but it's slower, needs a printer and scanner, loses quality each round, and leaves you with no record of when it was signed or whether the file changed afterwards. Signing online is faster and gives you a cleaner, more defensible result.</p>
+
+<h2>Sign your next contract online</h2>
+<p>Whether you're signing or sending, <a href="/app">Inkline</a> handles it: upload the contract, sign it yourself or send it to whoever needs to, and everyone gets the finished copy back. Free for 7 days, and the person signing never pays or creates an account.</p>
+
+<p style="font-size:14px;color:#6b7768"><em>General information, not legal advice. For high-value or specialised contracts, check the requirement in your country or ask a qualified lawyer.</em></p>
+`,
+    faq: [
+      {
+        q: "How do I sign a contract online?",
+        a: "If you were sent a signing link, open it, read the contract, tap the signature box and draw or type your signature, then confirm. If you only have a PDF, sign it in a free online tool and send it back. No printing or scanning needed.",
+      },
+      {
+        q: "How do I get someone else to sign a contract online?",
+        a: "Upload the contract (as a PDF) to a signing tool like Inkline, add the signer's name and email, mark where they sign, and send. They open a link, sign from their phone with no account, and you both get the signed copy.",
+      },
+      {
+        q: "Is signing a contract online legally binding?",
+        a: "Yes, for most agreements — electronic signatures are legally recognised in the US, UK, EU and most countries. The key is using a tool that records who signed and when.",
+      },
+      {
+        q: "Do I need an account or app to sign?",
+        a: "Not as the signer. With Inkline you just open the link and sign in your browser — no download, no sign-up, no payment.",
+      },
+    ],
+    related: [
+      "how-to-send-a-document-for-signature",
+      "are-electronic-signatures-legally-binding",
+      "how-to-sign-a-pdf-online-free",
+    ],
+  },
+  // ------------------------------------------------------------------
+  {
+    slug: "best-free-docusign-alternatives",
+    title: "The Best Free DocuSign Alternatives (2026)",
+    description:
+      "Looking for a free DocuSign alternative? Here's what to look for, the main options in 2026, and a simple, phone-first pick that needs no account for the person signing.",
+    keyword: "free docusign alternative",
+    date: "2026-12-13",
+    readingMins: 6,
+    excerpt:
+      "DocuSign is powerful, but often more than you need — and the cheaper plans cap how much you can send. Here's what to look for in a free alternative and the main options in 2026.",
+    bodyHtml: `
+<p>DocuSign is the name everyone knows, and it's a capable product. But for individuals, freelancers and small businesses it's often more tool — and more cost — than you need, and its lower plans cap how many documents you can send a month. If you just want to get things signed without paying for a heavy enterprise suite, here's how to choose an alternative, and the main options in 2026.</p>
+
+<h2>What to look for in a free alternative</h2>
+<ul>
+<li><strong>A genuinely usable free tier or low flat price</strong> — not a trial that expires in a few days, or a "free" plan that won't let you send anything.</li>
+<li><strong>No account required for the person signing.</strong> This is the big one. Many tools force your signer to create an account or install an app, and that's where deals stall. The best ones let the signer just open a link and sign.</li>
+<li><strong>Works on a phone.</strong> Most people will sign on their phone, so drawing a signature with a finger should be effortless.</li>
+<li><strong>A signing record.</strong> Who signed, when, and proof the document wasn't changed afterwards — this is what makes the signature hold up.</li>
+<li><strong>A clean finished file.</strong> Some tools staple a noisy certificate page onto your document; ideally the record is kept separately.</li>
+<li><strong>Multiple signers and send-to-many</strong> if you often need several people to sign.</li>
+</ul>
+
+<h2>The main options in 2026</h2>
+<p>Well-known DocuSign alternatives include <strong>Dropbox Sign</strong> (formerly HelloSign), <strong>SignWell</strong>, <strong>Jotform Sign</strong>, <strong>PandaDoc</strong>, <strong>DocuSeal</strong> (open-source), and <strong>Signaturely</strong>, among many others. They vary a lot: some are full document-workflow platforms, some are form-builders with signing bolted on, some are developer-focused and self-hosted. Most offer a free tier with a monthly send limit, and paid plans from there. Pricing and limits change often, so check each tool's current page before committing — but the categories above tell you most of what you need to pick.</p>
+<p>Roughly, they fall into three buckets:</p>
+<ul>
+<li><strong>Enterprise suites</strong> (DocuSign, PandaDoc) — powerful, lots of features, priced and built for teams and heavy volume.</li>
+<li><strong>Developer / self-hosted</strong> (DocuSeal and similar) — great if you want to run it yourself or wire it into your own product.</li>
+<li><strong>Simple senders</strong> — lightweight tools for people who just need to get a document signed quickly, without onboarding anyone.</li>
+</ul>
+
+<h2>Where Inkline fits</h2>
+<p><a href="/app">Inkline</a> is deliberately in that third bucket — built for the person who just needs something signed without friction:</p>
+<ul>
+<li><strong>The signer needs no account and no app</strong> — they open a link and sign in their browser, on their phone.</li>
+<li><strong>You mark where they sign</strong>, so there's no confusion, and you can send to one person or a whole list at once.</li>
+<li><strong>Everyone gets a clean signed copy</strong> with a record of who signed and when — no certificate page bolted onto your document.</li>
+<li><strong>Simple pricing</strong> — a free trial, then one flat plan, rather than per-seat enterprise tiers.</li>
+</ul>
+<p>It won't replace a full contract-lifecycle platform if that's what your team needs. But if DocuSign feels like overkill for how you actually sign things, a simpler tool will get you there faster. (In Nigeria specifically, see <a href="/blog/best-docusign-alternatives-nigeria">the best DocuSign alternatives in Nigeria</a>.)</p>
+
+<h2>The quick way to decide</h2>
+<p>Ask one question: <em>will the people you send to have to create an account?</em> If yes, you'll lose some of them to that friction. Pick a tool where signing is just opening a link — then the only thing left to do is send the document. <a href="/app">Try it with Inkline</a>: upload a PDF, mark where to sign, and send. Free for 7 days.</p>
+`,
+    faq: [
+      {
+        q: "What is the best free alternative to DocuSign?",
+        a: "It depends on your need. For simply getting documents signed without making the other person create an account, a lightweight tool like Inkline works well. For heavy team workflows, consider PandaDoc or Dropbox Sign; for self-hosting, DocuSeal. Check each tool's current free-tier limits before committing.",
+      },
+      {
+        q: "Is there a free e-signature tool that doesn't require the signer to sign up?",
+        a: "Yes. Inkline sends the signer a link they open and sign in their browser with no account or app. This removes the most common reason signing stalls.",
+      },
+      {
+        q: "Why look for a DocuSign alternative?",
+        a: "DocuSign is powerful but can be more tool and cost than individuals and small businesses need, and its lower plans cap monthly sends. A simpler or cheaper tool is often a better fit for occasional signing.",
+      },
+      {
+        q: "Are DocuSign alternatives legally valid?",
+        a: "Yes — a signature's legal validity comes from the law (ESIGN, eIDAS, etc.) and from a record of who signed and when, not from the brand. Any reputable e-signature tool that keeps that record produces binding signatures.",
+      },
+    ],
+    related: [
+      "best-docusign-alternatives-nigeria",
+      "how-to-send-a-document-for-signature",
+      "are-electronic-signatures-legally-binding",
+    ],
+  },
+  // ------------------------------------------------------------------
+  {
     slug: "are-electronic-signatures-legally-binding",
     title: "Are Electronic Signatures Legally Binding? (US, UK & EU)",
     description:
