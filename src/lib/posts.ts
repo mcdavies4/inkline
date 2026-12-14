@@ -26,6 +26,217 @@ const AUTHOR = "Emeka Azubuike";
 export const POSTS: Post[] = [
   // ------------------------------------------------------------------ newest
   {
+    slug: "how-to-sign-a-lease-online",
+    title: "How to Sign a Lease Online (Tenant & Landlord)",
+    description:
+      "Sign a lease online in minutes — whether you're a tenant signing one you were sent, or a landlord getting tenants and guarantors to sign. No printing, no scanning.",
+    keyword: "how to sign a lease online",
+    date: "2026-12-14",
+    readingMins: 6,
+    excerpt:
+      "Leases are the classic print-sign-scan nightmare — and they almost never need to be. Here's how to sign one online, from both the tenant's and the landlord's side.",
+    bodyHtml: `
+<p>A lease is the document people most often still print, sign, scan and email back — and it's almost never necessary. Signing a lease online is legal in most places, takes a few minutes, and works from a phone. Here's how, depending on which side you're on.</p>
+
+<h2>If you're a tenant signing a lease</h2>
+<p>Your landlord or agent has sent you a lease to sign:</p>
+<ol>
+<li><strong>Open the link they sent.</strong> A signing tool opens the lease in your browser — no account or app needed.</li>
+<li><strong>Read every page.</strong> Check the rent, the term, the deposit, the break clause and who's responsible for what. Don't rush this part.</li>
+<li><strong>Sign where marked.</strong> Tap the signature box, draw your signature with your finger, and confirm. If there's a date or initials field, fill those too.</li>
+<li><strong>Keep your copy.</strong> You'll get the completed lease back automatically, with a record of when everyone signed.</li>
+</ol>
+<p>Only sent a plain PDF with no signing link? You can sign it yourself — see <a href="/blog/how-to-sign-a-pdf-on-your-phone">how to sign a PDF on your phone</a> — and send it back, though a proper signing link is better for both sides.</p>
+
+<h2>If you're a landlord or agent sending a lease</h2>
+<p>You have the lease and need the tenant (and often a guarantor, or a second tenant) to sign:</p>
+<ol>
+<li><strong>Have the lease as a PDF.</strong> If it's a Word template, export it to PDF so the layout is fixed.</li>
+<li><strong>Upload it to a signing tool</strong> such as <a href="/app">Inkline</a>.</li>
+<li><strong>Add every signer</strong> — each tenant, any guarantor, and yourself if you countersign. Everyone signs the same lease.</li>
+<li><strong>Mark where each person signs</strong> so nobody signs the wrong line.</li>
+<li><strong>Send.</strong> Each person gets their own link, signs from their phone, and the fully-signed lease comes back to everyone.</li>
+</ol>
+<p>You can also see who has signed and nudge anyone who's holding things up — handy when a tenancy has a move-in date to hit. Full steps: <a href="/blog/how-to-send-a-document-for-signature">how to send a document for signature</a>.</p>
+
+<h2>Is a lease signed online legally valid?</h2>
+<p>For most residential and commercial tenancies, yes — an electronic signature on a lease is binding in the US, UK, EU and most countries, as long as there's a record of who signed and when. A few places have specific formalities for certain property documents (and some long leases or deeds can be exceptions), so if yours is unusual or high-value, check your local requirement. More on the law: <a href="/blog/are-electronic-signatures-legally-binding">are electronic signatures legally binding?</a> In Nigeria specifically, see <a href="/blog/how-to-sign-a-tenancy-agreement-in-nigeria">how to sign a tenancy agreement</a>.</p>
+
+<h2>Sign your lease online</h2>
+<p>Skip the printer. <a href="/app">Inkline</a> lets you sign a lease you were sent, or send one for your tenants to sign, all from a phone. Free for 7 days, and whoever signs never needs an account.</p>
+
+<p style="font-size:14px;color:#6b7768"><em>General information, not legal advice. Property rules vary by country and region; for an unusual or high-value lease, check your local requirement or ask a qualified lawyer.</em></p>
+`,
+    faq: [
+      {
+        q: "Can I sign a lease online?",
+        a: "Yes. For most tenancies an electronic signature on a lease is legally binding. You can sign one you were sent by opening the link and signing in your browser, or send one to tenants and guarantors to sign — no printing or scanning.",
+      },
+      {
+        q: "How do I get a tenant to sign a lease online?",
+        a: "Upload the lease (as a PDF) to a signing tool like Inkline, add each signer, mark where they sign, and send. They get a link and sign from their phone with no account, and the signed lease returns to everyone.",
+      },
+      {
+        q: "Can two tenants and a guarantor all sign the same lease?",
+        a: "Yes. Add each person as a signer with their own signature spot. Everyone signs the same document and you can track who has signed.",
+      },
+      {
+        q: "Is an online lease signature legally binding?",
+        a: "In most places, yes, provided there's a record of who signed and when. Some jurisdictions have specific formalities for certain property documents or long leases, so check your local rule if yours is unusual.",
+      },
+    ],
+    related: [
+      "how-to-send-a-document-for-signature",
+      "how-to-sign-a-tenancy-agreement-in-nigeria",
+      "are-electronic-signatures-legally-binding",
+    ],
+  },
+  // ------------------------------------------------------------------
+  {
+    slug: "how-to-request-a-signature-by-email",
+    title: "How to Request a Signature by Email (the Right Way)",
+    description:
+      "Stop attaching a PDF and asking people to print, sign and scan. Here's how to request a signature by email the right way — with a signing link — plus a copy-paste template.",
+    keyword: "how to request a signature by email",
+    date: "2026-12-14",
+    readingMins: 5,
+    excerpt:
+      "Attaching a PDF and asking someone to print, sign and scan it back is how signatures get stuck for days. Here's the faster way to request a signature by email — plus a template to copy.",
+    bodyHtml: `
+<p>There are two ways to request a signature by email. One gets signed in minutes; the other sits in someone's inbox for days. The difference is whether you send an attachment or a link.</p>
+
+<h2>The slow way (what most people do)</h2>
+<p>Attach the PDF, and write "please print, sign, scan and send it back." The problem: you've just handed the other person a chore. They need a printer, a scanner or a scanning app, and ten spare minutes. Many don't have all three to hand, so it waits — and you end up chasing. You also get back a crooked phone photo with no record of who actually signed or when.</p>
+
+<h2>The fast way: send a signing link</h2>
+<p>Instead of attaching the document, use a signing tool to send a link. The other person opens it, signs in their browser with a finger, and it's done — no printer, no scanner, no app. Here's how:</p>
+<ol>
+<li><strong>Upload your document</strong> (as a PDF) to a tool like <a href="/app">Inkline</a>.</li>
+<li><strong>Add the signer</strong> — their name and email.</li>
+<li><strong>Mark where they sign</strong> so there's no guesswork.</li>
+<li><strong>Send.</strong> The tool emails them the link for you, or gives you a link to paste into your own email or a message.</li>
+</ol>
+<p>You both get the signed copy back automatically, with a record of who signed and when. Full walkthrough: <a href="/blog/how-to-send-a-document-for-signature">how to send a document for signature</a>.</p>
+
+<h2>A template you can copy</h2>
+<p>If you're sending the link in your own email, keep it short and clear:</p>
+<blockquote>
+<p>Subject: Quick signature needed — [document name]</p>
+<p>Hi [name],</p>
+<p>Could you sign [document name]? It takes about a minute — just open the link below and sign on your phone, no account needed:</p>
+<p>[signing link]</p>
+<p>Let me know if anything looks off. Thanks!</p>
+<p>[your name]</p>
+</blockquote>
+<p>Three things make this work: it says how long it'll take ("about a minute"), it removes the friction ("no account needed"), and the call to action is a single link, not a chore.</p>
+
+<h2>Why a link beats an attachment</h2>
+<ul>
+<li><strong>Faster for them</strong> — no printing or scanning, signs on a phone.</li>
+<li><strong>You can see the status</strong> — whether they've opened and signed it, so you know when to nudge.</li>
+<li><strong>A real record</strong> — who signed and when, and the file can't be quietly edited afterwards.</li>
+<li><strong>A clean copy for everyone</strong> — not a blurry scan.</li>
+</ul>
+
+<h2>Request your next signature the fast way</h2>
+<p><a href="/app">Send it with Inkline</a>: upload the document, add the signer, mark where to sign, and send the link. Free for 7 days, and the person signing never pays or signs up.</p>
+`,
+    faq: [
+      {
+        q: "How do I request a signature by email?",
+        a: "Rather than attaching a PDF and asking the person to print and scan it, upload the document to a signing tool like Inkline, add the signer, mark where they sign, and send them a signing link. They sign in their browser in about a minute.",
+      },
+      {
+        q: "Should I attach the document or send a link?",
+        a: "Send a link. An attachment forces the other person to print, sign and scan, which is slow and gives you no record of who signed. A signing link lets them sign on their phone and records who signed and when.",
+      },
+      {
+        q: "What should I write when asking someone to sign?",
+        a: "Keep it short: name the document, say it takes about a minute and needs no account, and give a single link as the call to action. There's a copy-paste template in the article above.",
+      },
+      {
+        q: "Can I tell whether they've signed yet?",
+        a: "Yes — a signing tool shows you whether each person has opened and signed the document, so you know when to send a reminder instead of guessing.",
+      },
+    ],
+    related: [
+      "how-to-send-a-document-for-signature",
+      "how-to-sign-a-contract-online",
+      "how-to-sign-a-pdf-online-free",
+    ],
+  },
+  // ------------------------------------------------------------------
+  {
+    slug: "electronic-signature-for-small-business",
+    title: "Electronic Signatures for Small Business: A Practical Guide (2026)",
+    description:
+      "What small businesses actually need from an e-signature tool — low cost, no account for signers, multiple signers, mobile — plus the everyday documents to use it for.",
+    keyword: "electronic signature for small business",
+    date: "2026-12-14",
+    readingMins: 6,
+    excerpt:
+      "You don't need an enterprise suite to get contracts signed. Here's what a small business actually needs from an e-signature tool, what to use it for, and how to choose.",
+    bodyHtml: `
+<p>Electronic signatures are one of the easiest wins for a small business: they turn a two-day print-sign-scan-chase cycle into a two-minute link. But the big-name tools are built and priced for large teams. Here's what a small business actually needs, what to use it for, and how to pick without overpaying.</p>
+
+<h2>What a small business actually needs</h2>
+<ul>
+<li><strong>Low, predictable cost.</strong> A free trial or a single flat plan, not per-seat enterprise pricing or a "free" tier that won't let you send anything.</li>
+<li><strong>No account for the people you send to.</strong> Your clients and suppliers won't create an account to sign one document — and that friction is where deals stall. The signer should just open a link.</li>
+<li><strong>Mobile-first signing.</strong> Most people sign on a phone, so drawing a signature with a finger should be effortless.</li>
+<li><strong>Multiple signers and send-to-many.</strong> Two partners on a contract, or the same form to 20 new hires.</li>
+<li><strong>A signing record.</strong> Who signed, when, and proof the document wasn't changed — so a signature holds up if it's ever questioned.</li>
+<li><strong>A clean finished file.</strong> Your document back the way you sent it, with the signatures added — not buried under a certificate page.</li>
+</ul>
+
+<h2>What to use it for</h2>
+<p>Once it's set up, a small business signs far more than contracts:</p>
+<ul>
+<li>Client contracts, service agreements and SOWs</li>
+<li>NDAs and confidentiality agreements</li>
+<li>Quotes and estimates you want formally accepted</li>
+<li>New-hire and freelancer onboarding paperwork</li>
+<li>Consent forms, waivers and policy sign-offs</li>
+<li>Supplier and partnership agreements</li>
+<li>Tenancy or equipment-hire agreements</li>
+</ul>
+<p>Anywhere you currently say "print this, sign it, and send it back," a signing link does the job faster.</p>
+
+<h2>How to choose</h2>
+<p>Run any tool past one test: <em>will the person I send to have to sign up?</em> If yes, you'll lose some of them to that friction. After that, match the tool to your volume — an occasional sender needs something simple and cheap; a team sending dozens a day might justify a bigger platform. Don't pay for contract-lifecycle features, integrations and seats you won't use. We compare the landscape here: <a href="/blog/best-free-docusign-alternatives">the best free DocuSign alternatives</a>.</p>
+
+<h2>Are they legal for business use?</h2>
+<p>Yes — electronic signatures are legally binding for the vast majority of business agreements in the US, UK, EU and most countries. What matters is a record of who signed and when, which any reputable tool keeps for you. Details: <a href="/blog/are-electronic-signatures-legally-binding">are electronic signatures legally binding?</a></p>
+
+<h2>Get started</h2>
+<p><a href="/app">Inkline</a> is built for exactly this: upload a document, add your signer (or a whole list), mark where to sign, and send. The signer opens a link and signs on their phone with no account, and everyone gets the finished copy with a signing record. Free for 7 days, then one simple plan.</p>
+`,
+    faq: [
+      {
+        q: "What's the best electronic signature tool for a small business?",
+        a: "One that's cheap or free to start, lets the people you send to sign without creating an account, works on a phone, supports multiple signers, and keeps a record of who signed. Inkline is built for this; larger teams with heavy volume might prefer a bigger platform.",
+      },
+      {
+        q: "Do my clients need an account to sign?",
+        a: "They shouldn't. With Inkline the signer just opens a link and signs in their browser — no account, no app, no payment. Tools that force signers to sign up tend to lose signatures to that friction.",
+      },
+      {
+        q: "What can a small business use e-signatures for?",
+        a: "Client contracts, NDAs, quotes and estimates, onboarding paperwork, consent forms and waivers, supplier agreements, and tenancy or hire agreements — anywhere you'd otherwise print, sign and scan.",
+      },
+      {
+        q: "Are electronic signatures legal for business contracts?",
+        a: "Yes, for the vast majority of business agreements in most countries. The key is using a tool that records who signed and when.",
+      },
+    ],
+    related: [
+      "best-free-docusign-alternatives",
+      "how-to-send-a-document-for-signature",
+      "are-electronic-signatures-legally-binding",
+    ],
+  },
+  // ------------------------------------------------------------------
+  {
     slug: "how-to-sign-a-contract-online",
     title: "How to Sign a Contract Online (Step by Step)",
     description:
