@@ -13,6 +13,7 @@ export const metadata: Metadata = {
   // The site is indexable by default; private sections (sign, place, admin,
   // dashboard, billing) set their own noindex in their layouts.
   robots: { index: true, follow: true },
+  verification: { other: { "business-profile-verification": "p496pinU5kWihibfE15vJjqeALM_Pn3ymISGYr7Yr00" } },
   icons: { icon: "/favicon.png", apple: "/icon.svg" },
   alternates: { canonical: "/" },
   openGraph: {
